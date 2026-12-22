@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="seaGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#45FDFC"/>
+      <stop offset="42%" stop-color="#0A8BFF"/>
+      <stop offset="100%" stop-color="#06227A"/>
+    </linearGradient>
+    <linearGradient id="crimsonShard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B86"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="rimGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80FCFF"/>
+      <stop offset="100%" stop-color="#1CE0FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Dark Hour / Sea of Souls medallion (within ~10% margin: 26..230) -->
+  <circle cx="128" cy="128" r="96" fill="url(#seaGrad)" stroke="#081C44" stroke-width="6"/>
+  <circle cx="128" cy="128" r="88" fill="none" stroke="url(#rimGlow)" stroke-width="2.5" stroke-opacity="0.75"/>
+
+  <!-- Subtle Dark Hour clock ticks (12, 3, 6, 9) -->
+  <g stroke="#EBF9FF" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <line x1="128" y1="44" x2="128" y2="54"/>
+    <line x1="212" y1="128" x2="202" y2="128"/>
+    <line x1="128" y1="212" x2="128" y2="202"/>
+    <line x1="44" y1="128" x2="54" y2="128"/>
+  </g>
+
+  <!-- Cel-shaded underwater highlight wave -->
+  <path d="M56 102 C82 80, 128 84, 152 68 C176 52, 198 66, 206 88 C184 96, 160 112, 126 114 C96 116, 76 110, 56 102 Z" fill="#80FCFF" opacity="0.38"/>
+
+  <!-- Iconic P3R angular shattered glass shards -->
+  <polygon points="72,162 114,76 144,96 106,184" fill="#F4FBFF" opacity="0.95"/>
+  <polygon points="118,178 156,92 184,116 146,192" fill="#1CE0FF" opacity="0.9"/>
+  <polygon points="146,64 188,82 162,138 134,118" fill="url(#crimsonShard)" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.7"/>
+
+  <!-- Floating crimson accent shard & bubble -->
+  <polygon points="62,118 82,106 78,136" fill="url(#crimsonShard)"/>
+  <circle cx="176" cy="166" r="7" fill="#80FCFF" opacity="0.9"/>
+  <circle cx="192" cy="148" r="4" fill="#F4FBFF" opacity="0.85"/>
+</svg>

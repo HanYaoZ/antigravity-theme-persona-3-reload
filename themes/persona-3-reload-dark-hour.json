@@ -1,0 +1,57 @@
+{
+  "id": "persona-3-reload-dark-hour",
+  "label": "Persona 3 Reload · Dark Hour",
+  "mode": "dark",
+  "seeds": {
+    "background": "#061D17",
+    "foreground": "#EBFFF6",
+    "primary": "#2DFF9C",
+    "primaryForeground": "#031A10",
+    "codeForeground": "#8CFFCB",
+    "sidebar": "#041410E0",
+    "card": "#0A2E24B8",
+    "homeGlow": "#2DFF9C5C",
+    "border": "#2DFF9C36",
+    "cardBorder": "#2DFF9C6B",
+    "link": "#66FFB8",
+    "success": "#4DFFAC",
+    "warning": "#FFE055",
+    "error": "#FF5E7E",
+    "sidebarStrong": "#020D0AF2",
+    "cardStrong": "#0D3B2EE6",
+    "borderStrong": "#2DFF9C70",
+    "cardBorderStrong": "#8CFFCB99"
+  },
+  "syntax": {
+    "comment": "#76A896",
+    "punctuation": "#92C9B4",
+    "property": "#7DFFC4",
+    "deleted": "#FF5E7E",
+    "inserted": "#4DFFAC",
+    "tag": "#8CFFCB",
+    "constant": "#FFE055",
+    "number": "#FFE055",
+    "string": "#A6FF8A",
+    "attrName": "#7DFFC4",
+    "builtin": "#5EE6FF",
+    "operator": "#FF809B",
+    "variable": "#EBFFF6",
+    "attrValue": "#A6FF8A",
+    "keyword": "#FF5E7E",
+    "function": "#2DFF9C",
+    "className": "#FFE055",
+    "regex": "#D4B0FF"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/p3r-home-darkhour.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/p3r-chat-darkhour.svg",
+      "rendering": "auto",
+      "opacity": 0.85
+    }
+  }
+}

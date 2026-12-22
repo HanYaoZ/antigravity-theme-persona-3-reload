@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Persona 3 Reload · Dark Hour (影时间) Nocturnal Emerald & Full Moon Gold -->
+    <linearGradient id="dhBg" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#0D4232"/>
+      <stop offset="28%" stop-color="#082B22"/>
+      <stop offset="68%" stop-color="#061D17"/>
+      <stop offset="100%" stop-color="#061D17"/>
+    </linearGradient>
+
+    <radialGradient id="moonHalo" cx="72%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#FFE66D" stop-opacity="0.72"/>
+      <stop offset="26%" stop-color="#2DFF9C" stop-opacity="0.36"/>
+      <stop offset="65%" stop-color="#0C5C42" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#061D17" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="fullMoon" cx="44%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#FFF7C2"/>
+      <stop offset="55%" stop-color="#FFE055"/>
+      <stop offset="100%" stop-color="#9BE888" stop-opacity="0.88"/>
+    </radialGradient>
+
+    <linearGradient id="tartarusMist" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DFF9C" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#2DFF9C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D4232" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="crimsonShadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5474" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#C8103E" stop-opacity="0.48"/>
+    </linearGradient>
+
+    <linearGradient id="jadeShard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DFFC4" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#2DFF9C" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <style>
+      @keyframes mistDriftA {
+        0%, 100% { transform: translateX(-30px); opacity: 0.58; }
+        50% { transform: translateX(40px); opacity: 0.88; }
+      }
+      @keyframes mistDriftB {
+        0%, 100% { transform: translateX(35px); opacity: 0.45; }
+        50% { transform: translateX(-35px); opacity: 0.72; }
+      }
+      @keyframes dialSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes secHand {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes shardFloatA {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-14px) rotate(2.5deg); }
+      }
+      @keyframes shardFloatB {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(12px) rotate(-2.5deg); }
+      }
+      @keyframes emberRise {
+        0% { transform: translateY(140px); opacity: 0; }
+        20% { opacity: 0.75; }
+        80% { opacity: 0.45; }
+        100% { transform: translateY(-300px); opacity: 0; }
+      }
+      .ma { animation: mistDriftA 13s ease-in-out infinite; }
+      .mb { animation: mistDriftB 16s ease-in-out infinite; }
+      .dial { animation: dialSpin 90s linear infinite; transform-origin: 1160px 210px; }
+      .sec { animation: secHand 20s linear infinite; transform-origin: 1160px 210px; }
+      .sa { animation: shardFloatA 6.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .sb { animation: shardFloatB 8.5s ease-in-out infinite 1s; transform-box: fill-box; transform-origin: center; }
+      .em1 { animation: emberRise 9s linear infinite; }
+      .em2 { animation: emberRise 12s linear infinite 3.2s; }
+      @media (prefers-reduced-motion: reduce) {
+        .ma, .mb, .dial, .sec, .sa, .sb, .em1, .em2 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#dhBg)"/>
+  <rect width="1600" height="900" fill="url(#moonHalo)"/>
+
+  <!-- Drifting emerald Tartarus clouds -->
+  <g class="ma">
+    <ellipse cx="460" cy="180" rx="460" ry="95" fill="url(#tartarusMist)"/>
+    <ellipse cx="1180" cy="310" rx="520" ry="110" fill="url(#tartarusMist)" opacity="0.75"/>
+  </g>
+  <g class="mb">
+    <ellipse cx="820" cy="240" rx="540" ry="88" fill="url(#tartarusMist)" opacity="0.68"/>
+  </g>
+
+  <!-- Subtle Dark Hour typography watermark -->
+  <g fill="#E9FFF5" font-family="Segoe UI, Arial, sans-serif" letter-spacing="7" opacity="0.20">
+    <text x="88" y="128" font-size="18" font-weight="700">THE DARK HOUR</text>
+    <text x="88" y="152" font-size="12" font-weight="600" letter-spacing="5" fill="#FFE055">TARTARUS · FULL MOON OPERATION</text>
+  </g>
+  <line x1="88" y1="164" x2="310" y2="164" stroke="#2DFF9C" stroke-width="1" stroke-opacity="0.34"/>
+  <line x1="88" y1="164" x2="152" y2="164" stroke="#FF5474" stroke-width="2" stroke-opacity="0.68"/>
+
+  <!-- Iconic Dark Hour Glowing Full Moon & Midnight XII Clock -->
+  <g>
+    <circle cx="1160" cy="210" r="96" fill="url(#fullMoon)" opacity="0.82"/>
+    <circle cx="1160" cy="210" r="118" fill="none" stroke="#2DFF9C" stroke-width="1.4" stroke-opacity="0.52"/>
+    <g class="dial" fill="none" stroke="#FFE055" stroke-opacity="0.54">
+      <circle cx="1160" cy="210" r="138" stroke-width="1.2" stroke-dasharray="20 10 4 10"/>
+    </g>
+    <!-- 12 ticks -->
+    <g stroke="#E9FFF5" stroke-opacity="0.68" stroke-linecap="round">
+      <line x1="1160" y1="96" x2="1160" y2="114" stroke-width="3" stroke="#FF5474"/>
+      <line x1="1274" y1="210" x2="1256" y2="210" stroke-width="2.2"/>
+      <line x1="1160" y1="324" x2="1160" y2="306" stroke-width="2.2"/>
+      <line x1="1046" y1="210" x2="1064" y2="210" stroke-width="2.2"/>
+    </g>
+    <text x="1160" y="86" text-anchor="middle" fill="#FFE055" font-family="Georgia, serif" font-size="15" font-weight="700" letter-spacing="2" opacity="0.88">XII</text>
+    <!-- Midnight hands -->
+    <line x1="1160" y1="210" x2="1160" y2="144" stroke="#061D17" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+    <line x1="1160" y1="210" x2="1156" y2="120" stroke="#061D17" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+    <g class="sec">
+      <line x1="1160" y1="228" x2="1160" y2="116" stroke="#FF5474" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <circle cx="1160" cy="210" r="5" fill="#FF5474" stroke="#061D17" stroke-width="1.5"/>
+  </g>
+
+  <!-- Geometric Tartarus spire silhouettes in distance (top-safe framing) -->
+  <g fill="#0A2E24" stroke="#2DFF9C" stroke-opacity="0.22" stroke-width="1">
+    <polygon points="150,420 185,225 220,420"/>
+    <polygon points="215,430 238,285 262,430"/>
+    <polygon points="1395,430 1425,250 1455,430"/>
+  </g>
+
+  <!-- Floating crimson Shadow shards & jade glass -->
+  <g class="sa">
+    <polygon points="335,190 388,162 372,232 326,218" fill="url(#jadeShard)" stroke="#7DFFC4" stroke-width="1.1" stroke-opacity="0.5"/>
+    <polygon points="410,256 444,238 450,278 418,288" fill="url(#crimsonShadow)"/>
+    <polygon points="940,165 980,145 972,192 936,182" fill="url(#crimsonShadow)" opacity="0.8"/>
+  </g>
+  <g class="sb">
+    <polygon points="282,312 318,292 310,342 276,328" fill="url(#crimsonShadow)" opacity="0.75"/>
+    <polygon points="1320,295 1368,266 1356,332 1314,318" fill="url(#jadeShard)" stroke="#2DFF9C" stroke-width="1" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Rising Dark Hour luminous emerald & gold embers -->
+  <g class="em1" fill="#2DFF9C" opacity="0.62">
+    <circle cx="380" cy="360" r="3.5"/>
+    <circle cx="760" cy="340" r="2.8"/>
+    <circle cx="1010" cy="370" r="3.2"/>
+  </g>
+  <g class="em2" fill="#FFE055" opacity="0.56">
+    <circle cx="520" cy="380" r="3"/>
+    <circle cx="1290" cy="350" r="3.6"/>
+  </g>
+</svg>

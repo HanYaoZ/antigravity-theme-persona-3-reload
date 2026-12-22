@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Dark Hour Chat Background: atmospheric nocturnal emerald & subtle moonlight beams -->
+    <radialGradient id="dhChatBg" cx="76%" cy="14%" r="72%">
+      <stop offset="0%" stop-color="#104434" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#08241C" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#051712" stop-opacity="1"/>
+    </radialGradient>
+
+    <linearGradient id="moonRay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DFF9C" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#2DFF9C" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#061D17" stop-opacity="0"/>
+    </linearGradient>
+
+    <style>
+      @keyframes beamDrift {
+        0%, 100% { transform: translateX(0px) skewX(-16deg); opacity: 0.65; }
+        50% { transform: translateX(24px) skewX(-12deg); opacity: 0.95; }
+      }
+      @keyframes sporeRise {
+        0% { transform: translateY(160px); opacity: 0; }
+        20% { opacity: 0.55; }
+        82% { opacity: 0.30; }
+        100% { transform: translateY(-340px); opacity: 0; }
+      }
+      @keyframes ringTurn {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .bd { animation: beamDrift 13s ease-in-out infinite; }
+      .sp1 { animation: sporeRise 14s linear infinite; }
+      .sp2 { animation: sporeRise 18s linear infinite 5s; }
+      .rt { animation: ringTurn 140s linear infinite; transform-origin: 1320px 210px; }
+      @media (prefers-reduced-motion: reduce) {
+        .bd, .sp1, .sp2, .rt { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#dhChatBg)"/>
+
+  <g class="bd">
+    <polygon points="960,-40 1160,-40 940,900 720,900" fill="url(#moonRay)"/>
+    <polygon points="1240,-40 1420,-40 1230,900 1040,900" fill="url(#moonRay)" opacity="0.72"/>
+  </g>
+
+  <!-- Faint giant Dark Hour clock ring in upper-right distance -->
+  <g opacity="0.16" fill="none">
+    <circle cx="1320" cy="210" r="240" stroke="#2DFF9C" stroke-width="1.5"/>
+    <g class="rt">
+      <circle cx="1320" cy="210" r="272" stroke="#FFE055" stroke-width="1.2" stroke-dasharray="28 16 6 16"/>
+    </g>
+  </g>
+
+  <!-- Subtle Dark Hour floating crimson & jade shards at outer corners -->
+  <polygon points="95,185 135,162 122,216 88,204" fill="#FF5474" opacity="0.28"/>
+  <polygon points="1450,640 1498,610 1482,672 1442,658" fill="#2DFF9C" opacity="0.20"/>
+  <polygon points="130,720 162,702 154,742 124,734" fill="#2DFF9C" opacity="0.22"/>
+
+  <!-- Rising green/gold Tartarus motes -->
+  <g class="sp1" fill="#2DFF9C" opacity="0.48">
+    <circle cx="160" cy="640" r="3"/>
+    <circle cx="1390" cy="520" r="3.2"/>
+    <circle cx="1480" cy="760" r="2.4"/>
+  </g>
+  <g class="sp2" fill="#FFE055" opacity="0.42">
+    <circle cx="240" cy="780" r="2.6"/>
+    <circle cx="1290" cy="720" r="2.8"/>
+  </g>
+</svg>

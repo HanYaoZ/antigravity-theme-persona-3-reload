@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- 100% frameless coastal light caustics + floating P3R shards -->
+    <linearGradient id="dayBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#008BFF" stop-opacity="0.11"/>
+      <stop offset="45%" stop-color="#1CE0FF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F2F8FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="coralShardL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4769" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#D91A46" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <linearGradient id="azureShardL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#007BFF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#1CE0FF" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <style>
+      @keyframes raySway {
+        0%, 100% { transform: translateX(0px) skewX(-14deg); opacity: 0.7; }
+        50% { transform: translateX(20px) skewX(-10deg); opacity: 1; }
+      }
+      @keyframes shardDriftA {
+        0%, 100% { transform: translateY(0px); opacity: 0.62; }
+        50% { transform: translateY(-16px); opacity: 0.88; }
+      }
+      @keyframes shardDriftB {
+        0%, 100% { transform: translateY(0px); opacity: 0.50; }
+        50% { transform: translateY(14px); opacity: 0.78; }
+      }
+      .ra { animation: raySway 11s ease-in-out infinite; }
+      .sa { animation: shardDriftA 7.6s ease-in-out infinite; }
+      .sb { animation: shardDriftB 9.4s ease-in-out infinite 1.4s; }
+      @media (prefers-reduced-motion: reduce) {
+        .ra, .sa, .sb { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g class="ra">
+    <polygon points="150,-20 270,-20 160,500 30,500" fill="url(#dayBeam)"/>
+    <polygon points="540,-20 670,-20 550,540 420,540" fill="url(#dayBeam)" opacity="0.8"/>
+  </g>
+
+  <g class="sa">
+    <polygon points="6,148 22,134 18,172 4,164" fill="url(#coralShardL)"/>
+    <polygon points="796,256 814,240 816,280 798,272" fill="url(#coralShardL)"/>
+  </g>
+  <g class="sb">
+    <polygon points="4,768 20,752 16,794 2,786" fill="url(#azureShardL)"/>
+    <polygon points="798,516 814,500 810,538 796,530" fill="url(#azureShardL)"/>
+  </g>
+</svg>

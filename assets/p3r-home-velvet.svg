@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Persona 3 Reload · Velvet Room (天鹅绒房间) Deep Royal Velvet & Burnished Gold -->
+    <linearGradient id="vrBg" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#1A359E"/>
+      <stop offset="30%" stop-color="#11226E"/>
+      <stop offset="70%" stop-color="#0B1648"/>
+      <stop offset="100%" stop-color="#0B1648"/>
+    </linearGradient>
+
+    <radialGradient id="velvetSpot" cx="50%" cy="6%" r="54%">
+      <stop offset="0%" stop-color="#87B8FF" stop-opacity="0.54"/>
+      <stop offset="35%" stop-color="#2952CC" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0B1648" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="goldAura" cx="76%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#FFE69C" stop-opacity="0.40"/>
+      <stop offset="50%" stop-color="#F2C96B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B1648" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldFiligree" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="50%" stop-color="#F2C96B"/>
+      <stop offset="100%" stop-color="#B8892E"/>
+    </linearGradient>
+
+    <linearGradient id="blueWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE8FF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#2E8BFF" stop-opacity="0.58"/>
+    </linearGradient>
+
+    <style>
+      @keyframes arcanaSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes arcanaSpinRev {
+        0% { transform: rotate(360deg); }
+        100% { transform: rotate(0deg); }
+      }
+      @keyframes butterflyFloatA {
+        0%, 100% { transform: translate(0px, 0px) rotate(-6deg); }
+        50% { transform: translate(16px, -18px) rotate(4deg); }
+      }
+      @keyframes butterflyFloatB {
+        0%, 100% { transform: translate(0px, 0px) rotate(8deg); }
+        50% { transform: translate(-14px, -14px) rotate(-4deg); }
+      }
+      @keyframes moteRise {
+        0% { transform: translateY(150px); opacity: 0; }
+        22% { opacity: 0.72; }
+        82% { opacity: 0.36; }
+        100% { transform: translateY(-320px); opacity: 0; }
+      }
+      .sp1 { animation: arcanaSpin 72s linear infinite; transform-origin: 1220px 215px; }
+      .sp2 { animation: arcanaSpinRev 110s linear infinite; transform-origin: 1220px 215px; }
+      .bf1 { animation: butterflyFloatA 6.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .bf2 { animation: butterflyFloatB 7.8s ease-in-out infinite 1.1s; transform-box: fill-box; transform-origin: center; }
+      .mt1 { animation: moteRise 10s linear infinite; }
+      .mt2 { animation: moteRise 13s linear infinite 3.5s; }
+      @media (prefers-reduced-motion: reduce) {
+        .sp1, .sp2, .bf1, .bf2, .mt1, .mt2 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#vrBg)"/>
+  <rect width="1600" height="900" fill="url(#velvetSpot)"/>
+  <rect width="1600" height="900" fill="url(#goldAura)"/>
+
+  <!-- Velvet Room subtle elevator golden rail accents -->
+  <g stroke="url(#goldFiligree)" stroke-opacity="0.28" fill="none">
+    <line x1="64" y1="0" x2="64" y2="560" stroke-width="1.5"/>
+    <line x1="74" y1="0" x2="74" y2="520" stroke-width="0.8"/>
+    <line x1="1536" y1="0" x2="1536" y2="560" stroke-width="1.5"/>
+    <line x1="1526" y1="0" x2="1526" y2="520" stroke-width="0.8"/>
+  </g>
+
+  <!-- Velvet Room typography watermark -->
+  <g fill="#FFF0B8" font-family="Georgia, serif" letter-spacing="6" opacity="0.24">
+    <text x="108" y="128" font-size="18" font-weight="700">VELVET ROOM</text>
+    <text x="108" y="152" font-size="12" letter-spacing="4" fill="#9BE8FF">BETWEEN DREAM AND REALITY</text>
+  </g>
+  <line x1="108" y1="164" x2="328" y2="164" stroke="url(#goldFiligree)" stroke-width="1.2" stroke-opacity="0.45"/>
+
+  <!-- Rotating golden Arcana / Tarot Compass Ring in upper-right -->
+  <g fill="none" stroke="url(#goldFiligree)" opacity="0.62">
+    <circle cx="1220" cy="215" r="96" stroke-width="1.4"/>
+    <g class="sp1">
+      <circle cx="1220" cy="215" r="118" stroke-width="1.2" stroke-dasharray="18 8 4 8"/>
+      <polygon points="1220,104 1234,200 1330,215 1234,230 1220,326 1206,230 1110,215 1206,200" stroke-width="1" stroke-opacity="0.58"/>
+    </g>
+    <g class="sp2">
+      <circle cx="1220" cy="215" r="140" stroke-width="0.9" stroke-dasharray="6 10"/>
+    </g>
+    <text x="1220" y="223" text-anchor="middle" fill="#FFE69C" font-family="Georgia, serif" font-size="24" font-weight="700" opacity="0.85">V</text>
+  </g>
+
+  <!-- Iconic Glowing Blue Velvet Butterflies (Philemon / Elizabeth motif) -->
+  <g class="bf1">
+    <path d="M356,220 C334,196 310,204 318,224 C324,238 342,234 356,226 Z" fill="url(#blueWing)"/>
+    <path d="M356,220 C376,192 402,202 392,222 C386,236 368,234 356,226 Z" fill="url(#blueWing)"/>
+    <path d="M356,226 C340,236 326,252 338,256 C348,258 354,244 356,232 Z" fill="#7DD3FF" opacity="0.78"/>
+    <path d="M356,226 C372,236 386,252 374,256 C364,258 358,244 356,232 Z" fill="#7DD3FF" opacity="0.78"/>
+    <circle cx="356" cy="224" r="2.4" fill="#FFF0B8"/>
+  </g>
+  <g class="bf2">
+    <path d="M982,164 C966,148 948,154 954,168 C958,178 972,175 982,169 Z" fill="url(#blueWing)" opacity="0.82"/>
+    <path d="M982,164 C998,146 1016,154 1008,168 C1004,178 990,175 982,169 Z" fill="url(#blueWing)" opacity="0.82"/>
+    <circle cx="982" cy="167" r="2" fill="#FFF0B8"/>
+  </g>
+
+  <!-- Floating golden Tarot sparkles -->
+  <g class="mt1" fill="#FFE69C" opacity="0.68">
+    <polygon points="480,350 484,358 492,362 484,366 480,374 476,366 468,362 476,358"/>
+    <polygon points="1040,330 1043,336 1049,339 1043,342 1040,348 1037,342 1031,339 1037,336"/>
+  </g>
+  <g class="mt2" fill="#9BE8FF" opacity="0.58">
+    <circle cx="290" cy="360" r="3"/>
+    <circle cx="820" cy="340" r="2.5"/>
+    <circle cx="1370" cy="370" r="3.2"/>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "id": "persona-3-reload-light",
+  "label": "Persona 3 Reload",
+  "mode": "light",
+  "seeds": {
+    "background": "#F2F8FF",
+    "foreground": "#081C44",
+    "primary": "#006FE0",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#0052AD",
+    "sidebar": "#E1EFFCE0",
+    "card": "#FFFFFFBF",
+    "homeGlow": "#1CE0FF52",
+    "border": "#006FE033",
+    "cardBorder": "#006FE059",
+    "link": "#005CC5",
+    "success": "#047857",
+    "warning": "#B45309",
+    "error": "#D91A46",
+    "sidebarStrong": "#D2E7FAF2",
+    "cardStrong": "#FFFFFFEB",
+    "borderStrong": "#006FE066",
+    "cardBorderStrong": "#006FE080"
+  },
+  "syntax": {
+    "comment": "#4B6A94",
+    "punctuation": "#3D5C85",
+    "property": "#005BB5",
+    "deleted": "#D91A46",
+    "inserted": "#047857",
+    "tag": "#0066CC",
+    "constant": "#B45309",
+    "number": "#B45309",
+    "string": "#047857",
+    "attrName": "#005BB5",
+    "builtin": "#0052AD",
+    "operator": "#BE123C",
+    "variable": "#081C44",
+    "attrValue": "#047857",
+    "keyword": "#D91A46",
+    "function": "#0066CC",
+    "className": "#0052AD",
+    "regex": "#6D28D9"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/p3r-home-loop.webp",
+      "rendering": "auto",
+      "opacity": 0.55
+    },
+    "chat": {
+      "src": "assets/p3r-chat-loop.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    },
+    "chatColumn": {
+      "src": "assets/p3r-chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- 100% frameless underwater caustic shafts + drifting P3R shards (ZERO narrow-box scrim or borders!) -->
+    <linearGradient id="causticBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8AFFFF" stop-opacity="0.16"/>
+      <stop offset="40%" stop-color="#1CE0FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D3075" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="coralShard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6E8A" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#FF294F" stop-opacity="0.24"/>
+    </linearGradient>
+
+    <linearGradient id="aquaShard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8AFFFF" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#1CE0FF" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <style>
+      @keyframes raySwayA {
+        0%, 100% { transform: translateX(0px) skewX(-14deg); opacity: 0.72; }
+        50% { transform: translateX(22px) skewX(-10deg); opacity: 1; }
+      }
+      @keyframes raySwayB {
+        0%, 100% { transform: translateX(0px) skewX(-10deg); opacity: 0.55; }
+        50% { transform: translateX(-18px) skewX(-14deg); opacity: 0.88; }
+      }
+      @keyframes shardDriftA {
+        0%, 100% { transform: translateY(0px); opacity: 0.65; }
+        50% { transform: translateY(-18px); opacity: 0.94; }
+      }
+      @keyframes shardDriftB {
+        0%, 100% { transform: translateY(0px); opacity: 0.52; }
+        50% { transform: translateY(15px); opacity: 0.84; }
+      }
+      @keyframes bubbleRiseA {
+        0% { transform: translateY(110px); opacity: 0; }
+        18% { opacity: 0.52; }
+        82% { opacity: 0.30; }
+        100% { transform: translateY(-220px); opacity: 0; }
+      }
+      .ra { animation: raySwayA 10s ease-in-out infinite; }
+      .rb { animation: raySwayB 13s ease-in-out infinite; }
+      .sa { animation: shardDriftA 7.6s ease-in-out infinite; }
+      .sb { animation: shardDriftB 9.4s ease-in-out infinite 1.4s; }
+      .b1 { animation: bubbleRiseA 11.5s linear infinite; }
+      .b2 { animation: bubbleRiseA 14s linear infinite 4.2s; }
+      @media (prefers-reduced-motion: reduce) {
+        .ra, .rb, .sa, .sb, .b1, .b2 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle swaying underwater caustic rays from the top surface -->
+  <g class="ra">
+    <polygon points="140,-20 260,-20 150,520 20,520" fill="url(#causticBeam)"/>
+    <polygon points="540,-20 670,-20 550,560 410,560" fill="url(#causticBeam)" opacity="0.85"/>
+  </g>
+  <g class="rb">
+    <polygon points="350,-20 450,-20 350,480 230,480" fill="url(#causticBeam)" opacity="0.65"/>
+  </g>
+
+  <!-- Floating coral-crimson & ice-cyan shards drifting near outer edges -->
+  <g class="sa">
+    <polygon points="6,142 24,126 20,166 4,158" fill="url(#coralShard)"/>
+    <polygon points="794,248 814,230 816,274 796,266" fill="url(#coralShard)"/>
+    <polygon points="792,684 810,666 808,712 790,702" fill="url(#aquaShard)"/>
+  </g>
+  <g class="sb">
+    <polygon points="4,462 20,448 22,482 6,488" fill="url(#aquaShard)"/>
+    <polygon points="8,772 26,754 22,798 6,788" fill="url(#coralShard)" opacity="0.78"/>
+    <polygon points="796,104 812,90 810,126 794,118" fill="url(#aquaShard)"/>
+    <polygon points="796,506 814,490 810,532 794,524" fill="url(#coralShard)" opacity="0.72"/>
+  </g>
+
+  <!-- Delicate rising underwater bubbles -->
+  <g class="b1" fill="#8AFFFF" opacity="0.46">
+    <path d="M12,620 C16,616 21,619 20,625 C19,630 13,630 11,625 Z"/>
+    <path d="M800,410 C804,406 809,409 808,415 C807,420 801,420 799,415 Z"/>
+  </g>
+  <g class="b2" fill="#1CE0FF" opacity="0.38">
+    <path d="M15,280 C18,277 22,280 21,285 C20,289 15,289 14,285 Z"/>
+    <path d="M801,820 C805,816 810,819 809,825 C808,830 802,830 800,825 Z"/>
+  </g>
+</svg>

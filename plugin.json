@@ -1,0 +1,13 @@
+{
+  "name": "persona-3-reload",
+  "displayName": "Persona 3 Reload",
+  "version": "1.1.0",
+  "description": "Persona 3 Reload UI theme bundle featuring luminous Sea of Souls (Dark & Light) with a full-bleed underwater Makoto Yuki animation, plus Dark Hour and Velvet Room presets.",
+  "author": {
+    "name": "HanYaoZ",
+    "url": "https://github.com/HanYaoZ"
+  },
+  "homepage": "https://github.com/HanYaoZ/antigravity-theme-persona-3-reload",
+  "repository": "https://github.com/HanYaoZ/antigravity-theme-persona-3-reload",
+  "logo": "assets/logo.svg"
+}

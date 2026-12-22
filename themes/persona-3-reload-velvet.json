@@ -1,0 +1,57 @@
+{
+  "id": "persona-3-reload-velvet",
+  "label": "Persona 3 Reload · Velvet Room",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B1648",
+    "foreground": "#F3F6FF",
+    "primary": "#F2C96B",
+    "primaryForeground": "#141005",
+    "codeForeground": "#FFE69C",
+    "sidebar": "#070F36E0",
+    "card": "#122266B8",
+    "homeGlow": "#F2C96B52",
+    "border": "#F2C96B38",
+    "cardBorder": "#F2C96B70",
+    "link": "#87D8FF",
+    "success": "#5AE8B8",
+    "warning": "#FFE066",
+    "error": "#FF6B86",
+    "sidebarStrong": "#050A26F2",
+    "cardStrong": "#172B7DE6",
+    "borderStrong": "#F2C96B75",
+    "cardBorderStrong": "#FFE69C9E"
+  },
+  "syntax": {
+    "comment": "#8E9FD4",
+    "punctuation": "#A8B8E8",
+    "property": "#87D8FF",
+    "deleted": "#FF6B86",
+    "inserted": "#5AE8B8",
+    "tag": "#FFE69C",
+    "constant": "#F2C96B",
+    "number": "#F2C96B",
+    "string": "#7AF0CA",
+    "attrName": "#87D8FF",
+    "builtin": "#75B8FF",
+    "operator": "#FF94AA",
+    "variable": "#F3F6FF",
+    "attrValue": "#7AF0CA",
+    "keyword": "#FF6B86",
+    "function": "#F2C96B",
+    "className": "#9BE8FF",
+    "regex": "#DAB8FF"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/p3r-home-velvet.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/p3r-chat-velvet.svg",
+      "rendering": "auto",
+      "opacity": 0.88
+    }
+  }
+}

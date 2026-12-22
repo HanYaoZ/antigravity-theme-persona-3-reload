@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="dayBg" x1="40%" y1="0%" x2="60%" y2="100%">
+      <stop offset="0%" stop-color="#80EEFF"/>
+      <stop offset="22%" stop-color="#C6ECFF"/>
+      <stop offset="55%" stop-color="#E7F4FF"/>
+      <stop offset="82%" stop-color="#F2F8FF"/>
+      <stop offset="100%" stop-color="#F2F8FF"/>
+    </linearGradient>
+
+    <radialGradient id="daySun" cx="60%" cy="6%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.94"/>
+      <stop offset="35%" stop-color="#5CEBFF" stop-opacity="0.46"/>
+      <stop offset="78%" stop-color="#007BFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F2F8FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="dayRay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#008BFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#1CE0FF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#F2F8FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="dayRedShard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4769" stop-opacity="0.74"/>
+      <stop offset="100%" stop-color="#D91A46" stop-opacity="0.44"/>
+    </linearGradient>
+
+    <linearGradient id="dayBlueShard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#007BFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#1CE0FF" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <style>
+      @keyframes rippleDriftA {
+        0%, 100% { transform: translateX(0px) scaleX(1); opacity: 0.78; }
+        50% { transform: translateX(22px) scaleX(1.03); opacity: 0.94; }
+      }
+      @keyframes rippleDriftB {
+        0%, 100% { transform: translateX(0px) scaleX(1); opacity: 0.54; }
+        50% { transform: translateX(-24px) scaleX(0.97); opacity: 0.72; }
+      }
+      @keyframes raySway {
+        0%, 100% { transform: translateX(0px) skewX(-16deg); opacity: 0.72; }
+        50% { transform: translateX(24px) skewX(-12deg); opacity: 0.96; }
+      }
+      @keyframes shardFloatA {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(6px, -12px) rotate(2.2deg); }
+      }
+      @keyframes shardFloatB {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(-8px, -14px) rotate(-2.5deg); }
+      }
+      @keyframes bubbleRise {
+        0% { transform: translateY(150px); opacity: 0; }
+        20% { opacity: 0.55; }
+        82% { opacity: 0.35; }
+        100% { transform: translateY(-330px); opacity: 0; }
+      }
+      @keyframes clockRingSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes secondTick {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .rip-a { animation: rippleDriftA 7.8s ease-in-out infinite; transform-origin: 960px 60px; }
+      .rip-b { animation: rippleDriftB 9.6s ease-in-out infinite; transform-origin: 680px 90px; }
+      .ray-a { animation: raySway 9.5s ease-in-out infinite; }
+      .sh-a { animation: shardFloatA 6.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .sh-b { animation: shardFloatB 8.2s ease-in-out infinite 1s; transform-box: fill-box; transform-origin: center; }
+      .bub-1 { animation: bubbleRise 8.8s linear infinite; }
+      .bub-2 { animation: bubbleRise 10.6s linear infinite 2.5s; }
+      .clock-ring { animation: clockRingSpin 84s linear infinite; transform-origin: 1275px 215px; }
+      .sec-hand { animation: secondTick 24s linear infinite; transform-origin: 1275px 215px; }
+      @media (prefers-reduced-motion: reduce) {
+        .rip-a, .rip-b, .ray-a, .sh-a, .sh-b, .bub-1, .bub-2, .clock-ring, .sec-hand { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#dayBg)"/>
+  <rect width="1600" height="900" fill="url(#daySun)"/>
+
+  <g class="ray-a">
+    <polygon points="780,-30 960,-30 780,660 560,660" fill="url(#dayRay)"/>
+    <polygon points="1040,-30 1180,-30 1030,620 880,620" fill="url(#dayRay)" opacity="0.72"/>
+    <polygon points="340,-30 470,-30 340,560 200,560" fill="url(#dayRay)" opacity="0.5"/>
+  </g>
+
+  <g fill="#081C44" font-family="Segoe UI, Arial, sans-serif" letter-spacing="7" opacity="0.16">
+    <text x="88" y="128" font-size="18" font-weight="700">MEMENTO MORI</text>
+    <text x="88" y="152" font-size="12" font-weight="600" letter-spacing="5" fill="#006FE0">GEKKOUKAN · PORT ISLAND</text>
+  </g>
+  <line x1="88" y1="164" x2="296" y2="164" stroke="#006FE0" stroke-width="1" stroke-opacity="0.24"/>
+  <line x1="88" y1="164" x2="142" y2="164" stroke="#D91A46" stroke-width="2" stroke-opacity="0.52"/>
+
+  <!-- Subtle daylight XII geometric dial -->
+  <g opacity="0.46">
+    <circle cx="1275" cy="215" r="114" fill="none" stroke="#006FE0" stroke-width="1.2" stroke-opacity="0.38"/>
+    <g class="clock-ring" stroke="#006FE0" stroke-opacity="0.36" fill="none">
+      <circle cx="1275" cy="215" r="132" stroke-width="1" stroke-dasharray="16 10 4 10"/>
+    </g>
+    <line x1="1275" y1="215" x2="1275" y2="152" stroke="#081C44" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    <line x1="1275" y1="215" x2="1320" y2="180" stroke="#006FE0" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+    <g class="sec-hand">
+      <line x1="1275" y1="230" x2="1275" y2="126" stroke="#D91A46" stroke-width="1.3" stroke-linecap="round" opacity="0.8"/>
+    </g>
+    <circle cx="1275" cy="215" r="4" fill="#D91A46"/>
+  </g>
+
+  <g class="rip-a">
+    <path d="M540,0 L1440,0 C1380,26 1295,36 1205,44 C1110,52 1038,72 955,62 C875,52 815,38 730,36 C655,34 590,18 540,0 Z" fill="#008BFF" opacity="0.20"/>
+    <path d="M790,16 C875,8 990,10 1098,26 C1172,36 1225,54 1142,66 C1065,78 992,72 912,80 C852,86 804,68 838,52 C862,40 755,28 790,16 Z" fill="#FFFFFF" opacity="0.78"/>
+    <path d="M895,98 C952,88 1032,90 1084,102 C1108,108 1086,120 1036,122 C982,124 934,116 902,114 C876,112 876,102 895,98 Z" fill="#0094FF" opacity="0.22"/>
+  </g>
+  <g class="rip-b">
+    <path d="M160,0 L710,0 C650,24 570,40 480,42 C380,44 300,26 225,22 Z" fill="#007BFF" opacity="0.16"/>
+    <path d="M285,56 C362,46 448,52 502,66 C528,74 486,82 430,80 C364,78 254,66 285,56 Z" fill="#FFFFFF" opacity="0.65"/>
+  </g>
+
+  <g stroke-linecap="round">
+    <line x1="120" y1="380" x2="495" y2="42" stroke="#006FE0" stroke-width="1.4" opacity="0.28"/>
+    <line x1="158" y1="398" x2="422" y2="155" stroke="#D91A46" stroke-width="1.2" opacity="0.26"/>
+    <line x1="1125" y1="420" x2="1465" y2="108" stroke="#006FE0" stroke-width="1.4" opacity="0.28"/>
+  </g>
+
+  <g class="sh-a">
+    <polygon points="245,198 308,162 286,240 238,228" fill="url(#dayBlueShard)" stroke="#006FE0" stroke-width="1" stroke-opacity="0.35"/>
+    <polygon points="328,262 358,244 366,282 336,292" fill="url(#dayRedShard)"/>
+    <polygon points="1225,286 1286,246 1268,322 1218,312" fill="url(#dayBlueShard)" stroke="#006FE0" stroke-width="1" stroke-opacity="0.30"/>
+  </g>
+  <g class="sh-b">
+    <polygon points="388,136 420,122 410,164 380,154" fill="url(#dayRedShard)" opacity="0.82"/>
+    <polygon points="1138,144 1176,126 1166,170 1134,160" fill="url(#dayRedShard)" opacity="0.72"/>
+    <polygon points="1348,186 1396,162 1384,224 1344,208" fill="url(#dayBlueShard)"/>
+  </g>
+
+  <g class="bub-1" fill="#007BFF" opacity="0.24">
+    <path d="M362,360 C372,352 384,358 382,370 C380,380 364,382 358,372 Z"/>
+    <path d="M1018,330 C1026,324 1036,330 1034,339 C1032,347 1020,348 1015,340 Z"/>
+  </g>
+  <g class="bub-2" fill="#1CE0FF" opacity="0.32">
+    <path d="M518,390 C524,385 533,389 531,397 C529,404 519,405 516,398 Z"/>
+    <path d="M1196,372 C1205,365 1216,371 1214,382 C1212,391 1198,392 1193,383 Z"/>
+  </g>
+</svg>
